@@ -171,19 +171,3 @@ Interested in:
 ---
 
 ⭐ If you like this project, consider **starring the repository**.
-
----
-
-## 🚀 How to Add This README to GitHub
-
-1. Open **README.md** in your project
-2. Paste this content
-3. Save the file
-
-Then push to GitHub:
-
-```bash
-git add README.md
-git commit -m "Added project README"
-git push
-```
